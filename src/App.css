@@ -1,0 +1,65 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main container */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+/* Light Mode */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Dark Mode */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Heading */
+h1 {
+  font-size: 2rem;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+/* Button hover */
+button:hover {
+  opacity: 0.8;
+}
+
+/* Different button colors */
+button:nth-child(3) {
+  background-color: #4CAF50;
+  color: white;
+}
+
+button:nth-child(4) {
+  background-color: #f44336;
+  color: white;
+}
+
+button:nth-child(5) {
+  background-color: #2196F3;
+  color: white;
+}
